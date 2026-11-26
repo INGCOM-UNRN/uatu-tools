@@ -35,9 +35,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/INGCOM-UNRN-P1/uatu-tools"
-Repository = "https://github.com/INGCOM-UNRN-P1/uatu-tools.git"
-Issues = "https://github.com/INGCOM-UNRN-P1/uatu-tools/issues"
+Homepage = "https://github.com/INGCOM-UNRN/uatu-tools"
+Repository = "https://github.com/INGCOM-UNRN/uatu-tools.git"
+Issues = "https://github.com/INGCOM-UNRN/uatu-tools/issues"
 
 [project.scripts]
 uatu-audit = "uatu_tools.audit:main"
